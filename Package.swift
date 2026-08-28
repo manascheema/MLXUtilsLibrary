@@ -18,7 +18,7 @@ let package = Package(
         .package(url: "https://github.com/weichsel/ZIPFoundation.git", .upToNextMajor(from: "0.9.0")),
         .package(
             url: "https://github.com/manascheema/mlx-swift",
-            revision: "eca045da7231150045db0e233a8f5b8b83f7deb1"
+            revision: "1e4946b7a45b74243148b113c318c672e7460dd1"
         )
     ],
     targets: [
